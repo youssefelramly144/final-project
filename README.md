@@ -1,15 +1,15 @@
-# [Egypt's Labor Market & The Future of Jobs]
-### _[Analyzing the Relationship Between Egypt’s Labor Market and Migration]_
+# [Egypt's Labor Market: Who Faces the Highest Unemployment Rates?]
+
+### _[ Employment, Education and Age, 2010-2025]
 
 ---
 ##  Project Overview
-This project explores the evolution of Egypt's labor market and examines the relationship between workforce characteristics and changing job market requirements.
+This project analyzes the evolution of Egypt's labor market from 2010 to 2025 and shows who faces the highest unemployment rates.
 
-The analysis covers labor force data from 2010 to 2025, focusing on employment, unemployment, educational attainment, gender differences, urban-rural disparities, and regional variations across Egyptian governorates.
+The analysis covers the labor force, employment and unemployment, and breaks them down by education level, age group, gender, urban and rural areas, and Egyptian governorates and regions.
 
-The project also incorporates occupational outlook data to investigate the educational qualifications, skills, and competencies required across different occupations and geographic regions, alongside expected occupational trends up to 2030.
+The data was prepared and analyzed with Python and SQL, and the results are presented in interactive dashboards built with Tableau and Power BI.
 
-By combining workforce statistics with occupational requirements, the project aims to identify potential gaps between available workforce qualifications and labor market demands.
 ---
 
 ##  Team Members
@@ -36,14 +36,12 @@ By combining workforce statistics with occupational requirements, the project ai
 ---
 
 ##  Project Scope
-- [Analyze labor force and employment trends in Egypt (2010–2025).]  
-- [Examine unemployment patterns across governorates and demographic groups.]  
-- [Investigate the relationship between educational attainment and labor market outcomes.]  
-- [Analyze gender and urban-rural differences in workforce participation.]  
-- [Identify the most common educational qualifications and skills required across occupations.]  
-- [Explore regional differences in occupational concentration and workforce characteristics.]  
-- [Identify potential gaps between workforce qualifications and job market requirements.]  
-- [Explore future occupational trends and skills requirements up to 2030.]  
+- [- Analyze labor force and employment trends in Egypt (2010-2025).
+- Examine unemployment patterns across governorates and demographic groups.
+- Investigate the relationship between educational attainment and labor market outcomes.
+- Analyze gender and urban-rural differences in workforce participation.
+- Compare unemployment rates of university graduates with those of other education levels.
+- Identify regional differences in unemployment and labor force size.]  
 
 >  **Final Deliverable:** [Describe the final output of the project]
 
